@@ -1,4 +1,4 @@
-## Virtual DOM Node
+Class that implements a virtual DOM node
 
 ### Properties
 
