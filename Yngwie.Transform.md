@@ -5,7 +5,7 @@ Defines transformations between instances of STRING, NODE, and YNGWIE
 Property|Type|Description
 --------|----|-----------
 _value | * | Value to transform
-_type| STRING | What type _value is
+_type| STRING | Type of stored of value
 
 <a id="transform" />
 
