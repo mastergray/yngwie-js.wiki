@@ -47,14 +47,14 @@
 ### Static Method
 - [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_init)
 
-## Yngwie.Listener ([YngwieListener](#yngwieListener))
-### [CONSTRUCTOR](#listener)
+## Yngwie.Listener ([YngwieListener](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener))
+### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener)
 ### Instance Methods
-- [add](#listener_add)
-- [clone](#listener_clone)
-- [render](#listener_render)
+- [add](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener_add)
+- [clone](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener_clone)
+- [render](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener_render)
 ### Static Methods
-- [init](#listener_init)
+- [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener_init)
 
 ## Yngwie.Transform ([YngwieTransfrom](#yngwieTransform))
 ### [CONSTRUCTOR](#transform)
