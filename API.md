@@ -56,18 +56,18 @@
 ### Static Methods
 - [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener_init)
 
-## Yngwie.Transform ([YngwieTransfrom](#yngwieTransform))
-### [CONSTRUCTOR](#transform)
+## Yngwie.Transform ([YngwieTransfrom](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform))
+### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform)
 ### Instance Methods
-- [toNODE](#transform_toNode)
-- [toSTRING](#transform_toString)
-- [toYngwie](#transofmr_toYngwie)
+- [toNODE](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform_toNode)
+- [toSTRING](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform_toString)
+- [toYngwie](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transofmr_toYngwie)
 ### Static Methods
 - [init](#transform_init)
-- [toNODE](#tranform_toNode_static)
-- [toSTRING](#tranform_toString_static)
-- [toYNGWIE](#tranform_toYngwie_static)
-- [getType](#transform_getType)
+- [toNODE](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#tranform_toNode_static)
+- [toSTRING](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#tranform_toString_static)
+- [toYNGWIE](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#tranform_toYngwie_static)
+- [getType](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform_getType)
 
 ## Yngwie.Error ([YngwieError](#yngwieError))
 ### [CONSTRUCTOR](#error)
