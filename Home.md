@@ -1,5 +1,4 @@
-# yngwie
-A declarative approach to generating client-side HTML using it's own virtual DOM implementation.
+**yngwie** is a declarative approach to generating client-side HTML using it's own virtual DOM implementation.
 
 - [What Is This?](https://github.com/mastergray/yngwie-js/wiki/What-Is-This%3F#what-is-this)
 - [How To Use This?](#how-to-use-this)
