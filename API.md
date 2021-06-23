@@ -56,7 +56,7 @@
 ### Static Methods
 - [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener_init)
 
-## Yngwie.Transform ([YngwieTransfrom](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform))
+## Yngwie.Transform ([YngwieTransform](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform))
 ### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform)
 ### Instance Methods
 - [toNODE](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform_toNode)
