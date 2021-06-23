@@ -1,3 +1,5 @@
+<a id="yngwie-node-api"/>
+
 ## Yngwie.Node ([YngwieNode](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Node))
 ### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Node#node)
 ### Instance Methods
@@ -12,6 +14,8 @@
 ### Static Methods
 - [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Node#node_init)
 - [parse](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Node#node_parse)
+
+<a id="yngwie-element-api" />
 
 ## Yngwie.Element ([YngwieElement](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Element))
 ### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Element#elem)
@@ -37,6 +41,8 @@
 - [renderTo](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Element#renderTo)
 - [inject](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Element#inject)
 
+<a id="yngwie-textNode-api" />
+
 ## Yngwie.TextNode ([YngwieTextNode](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode))
 ### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode)
 ### Instance Method
@@ -47,6 +53,8 @@
 ### Static Method
 - [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_init)
 
+<a id="yngwie-listener-api" />
+
 ## Yngwie.Listener ([YngwieListener](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener))
 ### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener)
 ### Instance Methods
@@ -55,6 +63,8 @@
 - [render](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener_render)
 ### Static Methods
 - [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Listener#listener_init)
+
+<a id="yngwie-transform-api" />
 
 ## Yngwie.Transform ([YngwieTransform](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform))
 ### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform)
@@ -68,6 +78,8 @@
 - [toSTRING](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#tranform_toString_static)
 - [toYNGWIE](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#tranform_toYngwie_static)
 - [getType](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform_getType)
+
+<a id="yngwie-error-api" />
 
 ## Yngwie.Error ([YngwieError](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Error))
 ### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Error#error)
