@@ -1,3 +1,3 @@
 **yngwie** is built as an [ES6 module](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules), so you can't just *require* it with nodejs - nor would you want to since it's intended to run client-side in the browser. The two primary use cases then are to either include [yngwie.js](https://github.com/mastergray/yngwie-js/blob/main/dist/yngwie.js) as an external source with a `SCRIPT` tag or install from [NPM](https://www.npmjs.com/package/yngwie) and import the module into your project with [webpack](https://webpack.js.org/guides/getting-started/) using something like `import * as Yngwie from "yngwie"`.
 
-See some not so great examples [here](https://github.com/mastergray/yngwie-js/tree/main/test).
+See some not so great examples [here](https://github.com/mastergray/yngwie-js/tree/main/test). Otherwise, start with the API docs for [Yngiwe.Element](https://github.com/mastergray/yngwie-js/wiki/API#yngwie-element-api).
