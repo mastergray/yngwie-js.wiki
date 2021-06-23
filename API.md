@@ -69,7 +69,7 @@
 - [toYNGWIE](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#tranform_toYngwie_static)
 - [getType](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Transform#transform_getType)
 
-## Yngwie.Error ([YngwieError](#yngwieError))
-### [CONSTRUCTOR](#error)
+## Yngwie.Error ([YngwieError](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Error))
+### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Error#error)
 ### Instance Methods
-- [log](#error_log)
+- [log](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Error#error_log)
