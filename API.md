@@ -37,15 +37,15 @@
 - [renderTo](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Element#renderTo)
 - [inject](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Element#inject)
 
-## Yngwie.TextNode ([YngwieTextNode](#yngwieTextNode))
-### [CONSTRUCTOR](#textNode)
+## Yngwie.TextNode ([YngwieTextNode](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode))
+### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode)
 ### Instance Method
-- [text](#textNode_text)
-- [append](#textNode_append)
-- [render](#textNode_render)
-- [clone](#textNode_clone)
+- [text](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_text)
+- [append](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_append)
+- [render](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_render)
+- [clone](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_clone)
 ### Static Method
-- [init](#textNode_init)
+- [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_init)
 
 ## Yngwie.Listener ([YngwieListener](#yngwieListener))
 ### [CONSTRUCTOR](#listener)
