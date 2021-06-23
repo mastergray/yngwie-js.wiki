@@ -45,12 +45,12 @@
 
 ## Yngwie.TextNode ([YngwieTextNode](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode))
 ### [CONSTRUCTOR](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode)
-### Instance Method
+### Instance Methods
 - [text](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_text)
 - [append](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_append)
 - [render](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_render)
 - [clone](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_clone)
-### Static Method
+### Static Methods
 - [init](https://github.com/mastergray/yngwie-js/wiki/Yngwie.TextNode#textNode_init)
 
 <a id="yngwie-listener-api" />
