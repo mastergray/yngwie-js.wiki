@@ -1,5 +1,3 @@
-## What Is This?
-
 It's pretty much a virtual DOM, in that the [YngwieElement](#yngwieElement) class can represent DOM [elements](https://developer.mozilla.org/en-US/docs/Web/API/Element), can create and manipulate those elements without them being part of the DOM, and can render those elements into actual DOM nodes. It can also do the reverse though, using [YngwieTransform](#yngwieTransform) to generate yngwieElements from existing DOM nodes, or generate yngwieElements from a STRING of HTML markup, e.g. `<div>HTML Content</div>`
 
  **yngwie** node relationships are implemented as a linked list, which is why there is no "children" property. Instead, every [YngwieNode](#yngwieNode) instance, and it's subclasses, have references to their parent, first child, last child, next sibling, and previous sibling. There is a "children" method though that returns an array of nodes by iterating the first child's siblings until there aren't any siblings left to iterate.
