@@ -1,4 +1,4 @@
-Class that extends [Yngwie.Node](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Node) to implement a virtual text.
+Class that extends [Yngwie.Node](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Node) to implement a virtual text node.
 
 ## Yngwie.TextNode (YngwieNode => YngwieTextNode)
 Virtual DOM Text Node that extends [YngwieNode](#yngwieNode) class
